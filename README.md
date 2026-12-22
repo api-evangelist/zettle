@@ -166,23 +166,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.zettle.com/)
 - [Documentation](https://developer.zettle.com/docs/get-started)
 - [Pricing](https://www.zettle.com/gb/pricing)
-- [Blog](https://www.zettle.com/blog)
 - [Status](https://status.zettle.com/)
 
 ## API Evangelist rating
 
-**Kin Score 35.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 55.6 |
+| Contract quality | 57.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 32.4** — agent-ready
+**Agent readiness 35.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,8 +204,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.1** — Payments
+**Regulatory alignment 18.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zettle/](https://apis.io/providers/zettle/).
 
